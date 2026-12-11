@@ -1,0 +1,112 @@
+  <nav contextmenu="white">
+        
+          <a href="home.html" style="color: aliceblue;">Home</a> ||
+          <a href="experience.html" style="color: aliceblue;">Personal Experiences </a>||
+          <a href="hobbies.html" style="color: aliceblue;">Interests</a> ||
+        
+    
+
+        
+      </nav>
+<body style="background-image: url(img/contact.jpg);background-size: cover;background-position: center; color: azure;text-align:left;" vlink="blue" link="red">
+<h2 style="color:darkgreen;"><u></a>Contact </u></h2>
+          <ul>
+            <li>
+            <b>My whatsapp number😔</b>
+              <a href="tel:+254705754979">Dial</a>
+          </li>
+          <br>
+           <li>
+            <b>My call number😔:</b>
+          
+            <a href="tel:+254757288837">Dial</a>
+        </li>
+        <br>
+  <li>
+            <b>My facebook account😔:</b>
+      
+            Name: kipruto tito <br>
+            </li>
+            <br>
+            <li>
+            <b>Location:</b>Kisii
+          </li>
+          <br>
+       
+<li>
+<b>Email:</b><a href="mailto:kiprutotitus1551@gmail.com">mail me</a>
+</li>
+
+  </ul>
+
+<div >
+     <h2>Contact Form</h2>
+<form action="#" method="post" onsubmit="return validateForm()">
+  <div>
+    <label for="name">Full Name:</label><br>
+    <input type="text" id="name" name="name" required>
+  </div>
+  <br>
+
+  <div>
+    <label for="email">Email Address:</label><br>
+    <input type="email" id="email" name="email" required>
+  </div>
+  <br>
+
+  <div>
+    <label for="subject">Subject:</label><br>
+    <input type="text" id="subject" name="subject" required>
+  </div>
+  <br>
+
+  <div>
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" rows="5" cols="30" required></textarea>
+  </div>
+  <br>
+
+  <div id="error-msg" style="color: red;"></div>
+
+  <input type="submit" value="Send Message">
+  <input type="reset" value="Clear">
+</form>
+
+<script>
+  function validateForm() {
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const subject = document.getElementById("subject").value.trim();
+    const message = document.getElementById("message").value.trim();
+    const errorDiv = document.getElementById("error-msg");
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    errorDiv.textContent = "";
+
+    if (!name) {
+      errorDiv.textContent = "Please enter your name.";
+      return false;
+    }
+    if (!email || !emailPattern.test(email)) {
+      errorDiv.textContent = "Please enter a valid email address.";
+      return false;
+    }
+    if (!subject) {
+      errorDiv.textContent = "Please enter a subject.";
+      return false;
+    }
+    if (!message) {
+      errorDiv.textContent = "Please enter your message.";
+      return false;
+    }
+
+    return true;
+  }
+</script>
+
+        
+ <button style="background-color: aqua;padding: 10px 20px ;border-radius: 10px;text-align:left;"><a href="hobbies.html"style="text-decoration: none;color:red">PREVIOUS PAGE</a></button>
+
+<button style="background-color: aqua;padding: 10px 20px ;border-radius: 10px;text-align:center;"><a href="index.html" style="text-decoration: none;color:red">HOME PAGE</a></button>
+<button style="background-color: aqua;padding: 10px 20px ;border-radius: 10px;text-align:right;"><a href="contact.html"style="text-decoration: none;color:red">😔😔THIS IS THE LAST PAGE 😔😔</a></button>
+</div></body>
